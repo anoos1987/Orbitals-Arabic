@@ -19,6 +19,14 @@
 حمّل آخر إصدار من صفحة [Releases](../../releases/latest):
 `OrbitalsArabic-Patcher-v1.0.zip` (≈ 6.4 MB)
 
+## دعم المشروع / Support
+
+إذا أعجبك التعريب وحبيت تدعم استمرار المزيد من الترجمات والمودات، تقدر تدعمني على Ko-fi ☕:
+
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20on%20Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/i/IK3S52DEHPJ)
+
+If you like this translation and want to support future translations and mods, you can support me on Ko-fi ☕: https://ko-fi.com/i/IK3S52DEHPJ
+
 ## العربية
 
 ### ماذا يشمل التعريب
@@ -153,6 +161,8 @@ SHA-256: `107EA2FD349AF175A434C497FBB10B9C4DF6EB03301DF1CF4CA3E11846EABE20`
 
 أي ملاحظة أو خطأ في الترجمة أو التثبيت، اكتبه هنا أو افتح Issue في المستودع. استمتعوا! 🎮
 
+☕ **دعم المشروع:** https://ko-fi.com/i/IK3S52DEHPJ
+
 ### 🇸🇦 Orbitals (PC Recomp) — Full Arabic Translation v1.0 released!
 
 Hi everyone! I've finished a complete Modern Standard Arabic translation of Orbitals and I'm releasing it publicly.
@@ -191,3 +201,5 @@ SHA-256: `107EA2FD349AF175A434C497FBB10B9C4DF6EB03301DF1CF4CA3E11846EABE20`
 - Fan-made project, not affiliated with the game's developers or publishers.
 
 Found a typo or a bug? Reply here or open an issue on the repo. Enjoy! 🎮
+
+☕ **Support the project:** https://ko-fi.com/i/IK3S52DEHPJ
