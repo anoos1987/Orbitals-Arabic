@@ -8,6 +8,12 @@
 > **هذه الحزمة لا تحتوي على أي ملفات من اللعبة.** المثبّت يعدّل نسختك القانونية من اللعبة
 > على جهازك (يبني الملفات المعدّلة محليًا من ملفاتك الأصلية) ويحتفظ بنسخة احتياطية منها.
 
+## لقطات من اللعبة / Screenshots
+
+| القائمة الرئيسية | اختيار الحلقة | اللعب المحلي |
+|---|---|---|
+| ![القائمة الرئيسية](screenshots/main-menu.jpg) | ![اختيار الحلقة](screenshots/episode-select.jpg) | ![اللعب المحلي](screenshots/local-play.jpg) |
+
 ## التحميل
 
 حمّل آخر إصدار من صفحة [Releases](../../releases/latest):
@@ -103,3 +109,85 @@ Run **`Uninstall.cmd`** — restores originals from `Paks-ArabicBackup` and sets
 - Readex Pro font by Thomas Jockin et al. (SIL OFL 1.1, see `source\fonts\ReadexPro-OFL.txt`).
 
 Fan-made translation, not affiliated with the game's developers or publishers.
+
+---
+
+## الإعلان / Announcement
+
+### 🇸🇦 التعريب العربي الكامل للعبة Orbitals (PC Recomp) — الإصدار الأول v1.0
+
+أهلًا! خلصت ترجمة اللعبة كاملة للعربية الفصحى الحديثة، ونزّلتها للعامة.
+
+**وش يشمل التعريب؟**
+- **2,813 نصًا** مترجمًا: الحوارات كاملة (2,093 سطرًا) + الواجهة والقوائم والإعدادات والأصناف والأهداف والألعاب المصغّرة (720 نصًا).
+- الحوارات مراجَعة من ناحية التذكير/التأنيث والمخاطبة (ماكي، أومورا، كيناكوكو، تشيبي، توغن، جاغا…).
+- **خانة اللغة الكورية** صارت **«العربية»** وتظهر بكل اللغات.
+- خط **Readex Pro Bold** (مبني على Lexend المصمم لتحسين طلاقة القراءة) مدمج في واجهة اللعبة — حروف متصلة، اتجاه RTL صحيح، ووزن عريض أوضح.
+- النص الإنجليزي الأصلي باقٍ كما هو في خانة English.
+
+**مهم: الحزمة ما تحتوي أي ملفات من اللعبة.** المثبّت يعدّل نسختك القانونية على جهازك ويبني الملفات المعدّلة محليًا من ملفاتك، مع نسخة احتياطية ترجع لها في أي وقت.
+
+**التحميل:**
+https://github.com/anoos1987/Orbitals-Arabic/releases/latest
+الملف: `OrbitalsArabic-Patcher-v1.0.zip` (≈ 6.4 MB)
+SHA-256: `1AF6AD1A4AE7DAB88B9022E593B37444B8B82D01E98265FB18477A449FAB4F80`
+
+**طريقة التثبيت:**
+1. أغلق اللعبة وفكّ ضغط الحزمة.
+2. شغّل `Install.cmd` واختر مجلد لعبة Orbitals (اللي فيه `Orbitals.exe` و`Orbitals_data`).
+3. انتظر 1–3 دقائق، وشغّل اللعبة.
+4. من الإعدادات اختر **Text Language → العربية** (عادة تنضبط تلقائيًا).
+
+**المتطلبات:**
+- Orbitals PC Recomp مثبّتة وتعمل (Liftoff / RecompLauncher).
+- ≈ 38 GB مساحة فارغة أثناء التثبيت (الملفات المؤقتة تُحذف تلقائيًا).
+- Windows 10/11 مع PowerShell.
+
+**للإزالة:** شغّل `Uninstall.cmd` — يرجع الملفات الأصلية واللغة الإنجليزية.
+
+**ملاحظات:**
+- شروط الاستخدام (EULA) بقيت بالإنجليزية، والنصوص المحروقة داخل الصور/الفيديو ما تُرجمت.
+- تحديث أو إعادة استخراج بيانات اللعبة قد يعيد الملفات الأصلية — أعد تشغيل المثبّت.
+- المصادر كاملة (TSV + سكربتات + الخط ورخصته OFL) موجودة داخل الحزمة وفي المستودع.
+- المشروع من عمل المعجبين وغير تابع لمطوّري اللعبة أو ناشريها.
+
+أي ملاحظة أو خطأ في الترجمة أو التثبيت، اكتبه هنا أو افتح Issue في المستودع. استمتعوا! 🎮
+
+### 🇸🇦 Orbitals (PC Recomp) — Full Arabic Translation v1.0 released!
+
+Hi everyone! I've finished a complete Modern Standard Arabic translation of Orbitals and I'm releasing it publicly.
+
+**What's included:**
+- **2,813 translated strings**: full dialogue (2,093 lines) + UI, menus, settings, items, objectives and minigames (720 strings).
+- Dialogue checked for speaker gender/agreement (Maki, Omura, Kinakoko, Chibi, Togen, Jaga, etc.).
+- The **Korean language slot** is replaced with **العربية**, shown in every language.
+- **Readex Pro Bold** (a Lexend-based, reading-fluency typeface) embedded into the game's fallback UI font — proper joining, RTL and a bold weight for readability.
+- English text stays intact in the English slot.
+
+**Important: the package ships NO game files.** The installer patches your own legal copy locally and keeps a backup you can restore anytime.
+
+**Download:**
+https://github.com/anoos1987/Orbitals-Arabic/releases/latest
+File: `OrbitalsArabic-Patcher-v1.0.zip` (≈ 6.4 MB)
+SHA-256: `1AF6AD1A4AE7DAB88B9022E593B37444B8B82D01E98265FB18477A449FAB4F80`
+
+**Install:**
+1. Close the game and unzip the package.
+2. Run `Install.cmd` and select your Orbitals folder (the one with `Orbitals.exe` and `Orbitals_data`).
+3. Wait 1–3 minutes, then launch the game.
+4. In settings choose **Text Language → العربية** (usually set automatically).
+
+**Requirements:**
+- A working Orbitals PC Recomp install (Liftoff / RecompLauncher).
+- ≈ 38 GB free disk space during patching (temp files are deleted automatically).
+- Windows 10/11 with PowerShell.
+
+**Uninstall:** run `Uninstall.cmd` to restore the original files and English text.
+
+**Notes:**
+- The EULA and burned-in video/image text remain in English.
+- Re-extracting/updating the game data may restore the originals — just re-run the installer.
+- Full sources (TSV strings, build scripts, font + OFL license) are inside the package and repo.
+- Fan-made project, not affiliated with the game's developers or publishers.
+
+Found a typo or a bug? Reply here or open an issue on the repo. Enjoy! 🎮
