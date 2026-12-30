@@ -1,4 +1,4 @@
-# Orbitals — التعريب العربي / Arabic Translation
+# تعريب لعبة Orbitals / Arabic Translation
 
 **اللعبة:** Orbitals — نسخة PC Recomp (مشروع Liftoff / SwitchRecomp)
 **اللغة:** عربية فصحى حديثة — ترجمة كاملة لنصوص اللعبة
@@ -114,7 +114,7 @@ Fan-made translation, not affiliated with the game's developers or publishers.
 
 ## الإعلان / Announcement
 
-### 🇸🇦 التعريب العربي الكامل للعبة Orbitals (PC Recomp) — الإصدار الأول v1.0
+### 🇸🇦 تعريب لعبة Orbitals (PC Recomp) الكامل — الإصدار الأول v1.0
 
 أهلًا! خلصت ترجمة اللعبة كاملة للعربية الفصحى الحديثة، ونزّلتها للعامة.
 
@@ -130,7 +130,7 @@ Fan-made translation, not affiliated with the game's developers or publishers.
 **التحميل:**
 https://github.com/anoos1987/Orbitals-Arabic/releases/latest
 الملف: `OrbitalsArabic-Patcher-v1.0.zip` (≈ 6.4 MB)
-SHA-256: `1AF6AD1A4AE7DAB88B9022E593B37444B8B82D01E98265FB18477A449FAB4F80`
+SHA-256: `107EA2FD349AF175A434C497FBB10B9C4DF6EB03301DF1CF4CA3E11846EABE20`
 
 **طريقة التثبيت:**
 1. أغلق اللعبة وفكّ ضغط الحزمة.
@@ -169,7 +169,7 @@ Hi everyone! I've finished a complete Modern Standard Arabic translation of Orbi
 **Download:**
 https://github.com/anoos1987/Orbitals-Arabic/releases/latest
 File: `OrbitalsArabic-Patcher-v1.0.zip` (≈ 6.4 MB)
-SHA-256: `1AF6AD1A4AE7DAB88B9022E593B37444B8B82D01E98265FB18477A449FAB4F80`
+SHA-256: `107EA2FD349AF175A434C497FBB10B9C4DF6EB03301DF1CF4CA3E11846EABE20`
 
 **Install:**
 1. Close the game and unzip the package.
