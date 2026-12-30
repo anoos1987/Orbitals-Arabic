@@ -23,9 +23,9 @@
 
 إذا أعجبك التعريب وحبيت تدعم استمرار المزيد من الترجمات والمودات، تقدر تدعمني على Ko-fi ☕:
 
-[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20on%20Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/i/IK3S52DEHPJ)
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20on%20Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/anoos1987)
 
-If you like this translation and want to support future translations and mods, you can support me on Ko-fi ☕: https://ko-fi.com/i/IK3S52DEHPJ
+If you like this translation and want to support future translations and mods, you can support me on Ko-fi ☕: https://ko-fi.com/anoos1987
 
 ## العربية
 
@@ -161,7 +161,7 @@ SHA-256: `107EA2FD349AF175A434C497FBB10B9C4DF6EB03301DF1CF4CA3E11846EABE20`
 
 أي ملاحظة أو خطأ في الترجمة أو التثبيت، اكتبه هنا أو افتح Issue في المستودع. استمتعوا! 🎮
 
-☕ **دعم المشروع:** https://ko-fi.com/i/IK3S52DEHPJ
+☕ **دعم المشروع:** https://ko-fi.com/anoos1987
 
 ### 🇸🇦 Orbitals (PC Recomp) — Full Arabic Translation v1.0 released!
 
@@ -202,4 +202,4 @@ SHA-256: `107EA2FD349AF175A434C497FBB10B9C4DF6EB03301DF1CF4CA3E11846EABE20`
 
 Found a typo or a bug? Reply here or open an issue on the repo. Enjoy! 🎮
 
-☕ **Support the project:** https://ko-fi.com/i/IK3S52DEHPJ
+☕ **Support the project:** https://ko-fi.com/anoos1987
